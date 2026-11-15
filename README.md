@@ -14,16 +14,16 @@
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
-| [tokenizer-mono](https://github.com/georgemandis/tokenizer-mono) | A monospace color font that highlights LLM tokens as you type. 28 faces, one per tokenizer (cl100k, o200k, Llama, Gemma, Qwen, DeepSeek, Kimi K2 and more), built from OpenType substitution rules and a color table. No JavaScript. |
-| [patui](https://github.com/georgemandis/patui) | The elegance of MS Paint meets the user-friendliness of Vim wrapped in the performance of JavaScript. |
-| [eng-leader-tools](https://github.com/georgemandis/eng-leader-tools) | Bash scripts for engineering leadership metrics. DORA, PR health, review load, lottery factor, and more. Just gh + jq. |
-| [morethanmusic.dev](https://github.com/georgemandis/morethanmusic.dev) | More than Music with MIDI: make a MIDI device do something in p5.js, Processing or Python Mode. Explorer, device catalog, helpers, firmware, talks since 2017. |
-| [circuit-playground-midi-multi-tool](https://github.com/georgemandis/circuit-playground-midi-multi-tool) | Turn your Adafruit Circuit Playground into a multi-faceted MIDI controller. Designed for my workshops experimenting with the WebMIDI API |
-| [espruino-zoom-muter](https://github.com/georgemandis/espruino-zoom-muter) | A DIY Zoom "mute" button for your Puck.js BLE beacon (Espruino) |
-| [puck-js-midi-clicker](https://github.com/georgemandis/puck-js-midi-clicker) | Use Puck.js as a BLE MIDI controller. Reacts to single, double and triple-clicks. |
-| [arduino-midiusb-starter](https://github.com/georgemandis/arduino-midiusb-starter) | One button, one knob, one LED. The smallest USB MIDI device worth plugging in, for any Arduino-style |
-| [trinkey-midi](https://github.com/georgemandis/trinkey-midi) | CircuitPython firmware that turns Adafruit's Slide Trinkey M0 and Rotary Trinkey M0 into USB MIDI |
-| [pbcopy-pbpaste-remote](https://github.com/georgemandis/pbcopy-pbpaste-remote) | pbcopy and pbpaste for the machines you SSH into, via OSC 52 |
+| [schrodinger-plugin-ocr](https://github.com/georgemandis/schrodinger-plugin-ocr) |  |
+| [schrodinger-plugin-redact](https://github.com/georgemandis/schrodinger-plugin-redact) | Schrödinger plugin: Paste a clip, or a picture of text, with its personal identifiers and secrets hidden |
+| [schrodinger-plugin-image](https://github.com/georgemandis/schrodinger-plugin-image) | Schrödinger plugin: Convert a copied image to PNG or JPEG, remove its metadata or its background, or resize it |
+| [schrodinger-plugin-query](https://github.com/georgemandis/schrodinger-plugin-query) | Schrödinger plugin: Run SQL over a copied table: totals, averages, counts by group, or your own query |
+| [schrodinger-plugin-audio](https://github.com/georgemandis/schrodinger-plugin-audio) | Schrödinger plugin: Paste text as a spoken audio file, or a copied recording or video as its transcript |
+| [schrodinger-plugin-attachment](https://github.com/georgemandis/schrodinger-plugin-attachment) | Schrödinger plugin: Paste the clip as a file attachment, or bundle it (or the files you copied) into one ZIP |
+| [schrodinger-plugin-ask](https://github.com/georgemandis/schrodinger-plugin-ask) | Schrödinger plugin: Put a clip to a model running on your machine through Ollama: summarize, fix, explain, or ask your own question |
+| [schrodinger-plugin-copycat-catala](https://github.com/georgemandis/schrodinger-plugin-copycat-catala) | Schrödinger plugin: translate clipboard text to Catalan |
+| [schrodinger-plugin-markdown](https://github.com/georgemandis/schrodinger-plugin-markdown) | Markdown plugin for Schrödinger clipboard manager |
+| [schrodinger-plugin-youtube](https://github.com/georgemandis/schrodinger-plugin-youtube) | Schrödinger plugin: Paste a YouTube link as a titled link, the video's details, its transcript, or an embed |
 
 ---
 
