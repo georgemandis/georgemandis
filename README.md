@@ -5,15 +5,18 @@
 #### Latest Blog Posts
 | Title | Date |
 | --- | --- |
+| [Let&#39;s Meet in the Middle](https://george.mand.is/2026/11/lets-meet-in-the-middle/) | Nov 17, 2026 |
 | [Tokenizer Mono](https://george.mand.is/2026/11/the-tokenizer-font/) | Nov 4, 2026 |
 | [You Already Don&#39;t Understand Your Code](https://george.mand.is/2026/10/you-already-dont-understand-your-code/) | Oct 28, 2026 |
 | [Processing Community Day NYC 2026 • MIDI Workshop Preview](https://george.mand.is/2026/09/processing-community-day-nyc-2026-midi-workshop-preview/) | Sep 19, 2026 |
 | [AI Enablement Theater™](https://george.mand.is/2026/09/ai-enablement-theatertm/) | Sep 3, 2026 |
-| [tezcatl: a 2MB alternative to Puppeteer for scraping on macOS](https://george.mand.is/2026/05/tezcatl-a-2mb-alternative-to-puppeteer-for-scraping-on-macos/) | May 29, 2026 |
 
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
+| [mcp-census-data](https://github.com/georgemandis/mcp-census-data) | Proof-of-concept MCP server built around select Census Bureau APIs |
+| [poltergeist](https://github.com/georgemandis/poltergeist) | Cross-platform accessibility CLI & library. Inspect UI elements, manage windows, and perform actions through native OS accessibility APIs. Built in Zig. |
+| [loupe](https://github.com/georgemandis/loupe) | Computer vision CLI — detect faces, read text, and scan barcodes using native OS APIs. Written in Zig. |
 | [schrodinger-plugin-ocr](https://github.com/georgemandis/schrodinger-plugin-ocr) |  |
 | [schrodinger-plugin-redact](https://github.com/georgemandis/schrodinger-plugin-redact) | Schrödinger plugin: Paste a clip, or a picture of text, with its personal identifiers and secrets hidden |
 | [schrodinger-plugin-image](https://github.com/georgemandis/schrodinger-plugin-image) | Schrödinger plugin: Convert a copied image to PNG or JPEG, remove its metadata or its background, or resize it |
@@ -21,9 +24,6 @@
 | [schrodinger-plugin-audio](https://github.com/georgemandis/schrodinger-plugin-audio) | Schrödinger plugin: Paste text as a spoken audio file, or a copied recording or video as its transcript |
 | [schrodinger-plugin-attachment](https://github.com/georgemandis/schrodinger-plugin-attachment) | Schrödinger plugin: Paste the clip as a file attachment, or bundle it (or the files you copied) into one ZIP |
 | [schrodinger-plugin-ask](https://github.com/georgemandis/schrodinger-plugin-ask) | Schrödinger plugin: Put a clip to a model running on your machine through Ollama: summarize, fix, explain, or ask your own question |
-| [schrodinger-plugin-copycat-catala](https://github.com/georgemandis/schrodinger-plugin-copycat-catala) | Schrödinger plugin: translate clipboard text to Catalan |
-| [schrodinger-plugin-markdown](https://github.com/georgemandis/schrodinger-plugin-markdown) | Markdown plugin for Schrödinger clipboard manager |
-| [schrodinger-plugin-youtube](https://github.com/georgemandis/schrodinger-plugin-youtube) | Schrödinger plugin: Paste a YouTube link as a titled link, the video's details, its transcript, or an embed |
 
 ---
 
