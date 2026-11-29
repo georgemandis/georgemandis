@@ -14,6 +14,8 @@
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
+| [buboreader-ce](https://github.com/georgemandis/buboreader-ce) | Bubo Reader CE: the open-source, self-hosted RSS reader for the terminal, over SSH |
+| [bubo-rss](https://github.com/georgemandis/bubo-rss) | An irrationally minimalist, static feed reader (RSS, Atom, JSON) you can instantly deploy on Netlify, Glitch or your own server. |
 | [mcp-census-data](https://github.com/georgemandis/mcp-census-data) | Proof-of-concept MCP server built around select Census Bureau APIs |
 | [poltergeist](https://github.com/georgemandis/poltergeist) | Cross-platform accessibility CLI & library. Inspect UI elements, manage windows, and perform actions through native OS accessibility APIs. Built in Zig. |
 | [loupe](https://github.com/georgemandis/loupe) | Computer vision CLI — detect faces, read text, and scan barcodes using native OS APIs. Written in Zig. |
@@ -22,8 +24,6 @@
 | [schrodinger-plugin-image](https://github.com/georgemandis/schrodinger-plugin-image) | Schrödinger plugin: Convert a copied image to PNG or JPEG, remove its metadata or its background, or resize it |
 | [schrodinger-plugin-query](https://github.com/georgemandis/schrodinger-plugin-query) | Schrödinger plugin: Run SQL over a copied table: totals, averages, counts by group, or your own query |
 | [schrodinger-plugin-audio](https://github.com/georgemandis/schrodinger-plugin-audio) | Schrödinger plugin: Paste text as a spoken audio file, or a copied recording or video as its transcript |
-| [schrodinger-plugin-attachment](https://github.com/georgemandis/schrodinger-plugin-attachment) | Schrödinger plugin: Paste the clip as a file attachment, or bundle it (or the files you copied) into one ZIP |
-| [schrodinger-plugin-ask](https://github.com/georgemandis/schrodinger-plugin-ask) | Schrödinger plugin: Put a clip to a model running on your machine through Ollama: summarize, fix, explain, or ask your own question |
 
 ---
 
