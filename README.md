@@ -14,11 +14,11 @@
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
+| [buboreader-ce](https://github.com/georgemandis/buboreader-ce) | Bubo Reader CE: the open-source, self-hosted RSS reader for the terminal, over SSH |
 | [schrodinger-plugin-faces](https://github.com/georgemandis/schrodinger-plugin-faces) |  |
 | [schrodinger-plugin-ocr](https://github.com/georgemandis/schrodinger-plugin-ocr) |  |
 | [schrodinger-plugin-audio](https://github.com/georgemandis/schrodinger-plugin-audio) | Schrödinger plugin: Paste text as a spoken audio file, or a copied recording or video as its transcript |
 | [bubo-rss](https://github.com/georgemandis/bubo-rss) | An irrationally minimalist, static feed reader (RSS, Atom, JSON) you can instantly deploy on Netlify, Glitch or your own server. |
-| [buboreader-ce](https://github.com/georgemandis/buboreader-ce) | Bubo Reader CE: the open-source, self-hosted RSS reader for the terminal, over SSH |
 | [schrodinger-plugin-redact](https://github.com/georgemandis/schrodinger-plugin-redact) | Schrödinger plugin: Paste a clip, or a picture of text, with its personal identifiers and secrets hidden |
 | [.github](https://github.com/georgemandis/.github) | Defaults for my public repositories |
 | [mcp-census-data](https://github.com/georgemandis/mcp-census-data) | Proof-of-concept MCP server built around select Census Bureau APIs |
